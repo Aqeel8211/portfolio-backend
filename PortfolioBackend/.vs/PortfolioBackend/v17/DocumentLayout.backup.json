@@ -1,0 +1,473 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\portfoliobackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:portfoliobackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\services\\dialogflowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:services\\dialogflowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\app_data\\dialogflow-key.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:app_data\\dialogflow-key.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\models\\chatbotmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:models\\chatbotmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\services\\idialogflowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:services\\idialogflowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\controllers\\chatbotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:controllers\\chatbotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\services\\localaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:services\\localaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\controllers\\experiencescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:controllers\\experiencescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\models\\experience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:models\\experience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\controllers\\achievementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:controllers\\achievementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\models\\achievement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:models\\achievement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\models\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:models\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\data\\portfoliodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:data\\portfoliodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\models\\certification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:models\\certification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\controllers\\certificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:controllers\\certificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\controllers\\educationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:controllers\\educationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\models\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:models\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\controllers\\seedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:controllers\\seedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\models\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:models\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|d:\\portfolio_react\\portfolio-backend\\portfoliobackend\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E107F5C-0EC0-4DA7-9F1B-6D168E41B287}|PortfolioBackend.csproj|solutionrelative:models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 17,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DialogflowService.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Services\\DialogflowService.cs",
+              "RelativeDocumentMoniker": "Services\\DialogflowService.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Services\\DialogflowService.cs",
+              "RelativeToolTip": "Services\\DialogflowService.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAAwLkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T11:46:53.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IDialogflowService.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Services\\IDialogflowService.cs",
+              "RelativeDocumentMoniker": "Services\\IDialogflowService.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Services\\IDialogflowService.cs",
+              "RelativeToolTip": "Services\\IDialogflowService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T11:46:09.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatbotModels.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\ChatbotModels.cs",
+              "RelativeDocumentMoniker": "Models\\ChatbotModels.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\ChatbotModels.cs",
+              "RelativeToolTip": "Models\\ChatbotModels.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T11:44:36.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-24T11:50:14.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAIwGkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:50:34.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PortfolioBackend.csproj",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\PortfolioBackend.csproj",
+              "RelativeDocumentMoniker": "PortfolioBackend.csproj",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\PortfolioBackend.csproj",
+              "RelativeToolTip": "PortfolioBackend.csproj",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwCIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-04T10:58:43.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dialogflow-key.json",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\App_Data\\dialogflow-key.json",
+              "RelativeDocumentMoniker": "App_Data\\dialogflow-key.json",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\App_Data\\dialogflow-key.json",
+              "RelativeToolTip": "App_Data\\dialogflow-key.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-04T08:33:53.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChatbotController.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\ChatbotController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ChatbotController.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\ChatbotController.cs",
+              "RelativeToolTip": "Controllers\\ChatbotController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T11:49:43.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LocalAIService.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Services\\LocalAIService.cs",
+              "RelativeDocumentMoniker": "Services\\LocalAIService.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Services\\LocalAIService.cs",
+              "RelativeToolTip": "Services\\LocalAIService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAiwFUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T11:48:57.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Skill.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Skill.cs",
+              "RelativeDocumentMoniker": "Models\\Skill.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Skill.cs",
+              "RelativeToolTip": "Models\\Skill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:46:18.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ExperiencesController.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\ExperiencesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExperiencesController.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\ExperiencesController.cs",
+              "RelativeToolTip": "Controllers\\ExperiencesController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAQwH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:53:55.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Experience.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Experience.cs",
+              "RelativeDocumentMoniker": "Models\\Experience.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Experience.cs",
+              "RelativeToolTip": "Models\\Experience.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:46:53.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AchievementsController.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\AchievementsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AchievementsController.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\AchievementsController.cs",
+              "RelativeToolTip": "Controllers\\AchievementsController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAwGoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:55:17.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Achievement.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Achievement.cs",
+              "RelativeDocumentMoniker": "Models\\Achievement.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Achievement.cs",
+              "RelativeToolTip": "Models\\Achievement.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:48:07.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PortfolioDbContext.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Data\\PortfolioDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\PortfolioDbContext.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Data\\PortfolioDbContext.cs",
+              "RelativeToolTip": "Data\\PortfolioDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:49:28.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Education.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Education.cs",
+              "RelativeDocumentMoniker": "Models\\Education.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Education.cs",
+              "RelativeToolTip": "Models\\Education.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAywCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:47:35.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EducationController.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\EducationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EducationController.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\EducationController.cs",
+              "RelativeToolTip": "Controllers\\EducationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:54:40.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Certification.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Certification.cs",
+              "RelativeDocumentMoniker": "Models\\Certification.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Certification.cs",
+              "RelativeToolTip": "Models\\Certification.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T12:12:38.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CertificationsController.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\CertificationsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CertificationsController.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\CertificationsController.cs",
+              "RelativeToolTip": "Controllers\\CertificationsController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAUwHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T12:14:37.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\AuthController.cs",
+              "RelativeDocumentMoniker": "Models\\AuthController.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\AuthController.cs",
+              "RelativeToolTip": "Models\\AuthController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T12:03:27.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "Models\\LoginResponse.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\LoginResponse.cs",
+              "RelativeToolTip": "Models\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T12:02:16.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginModel.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\LoginModel.cs",
+              "RelativeToolTip": "Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T12:01:33.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SeedController.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\SeedController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SeedController.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\SeedController.cs",
+              "RelativeToolTip": "Controllers\\SeedController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:26:11.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SkillsController.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\SkillsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SkillsController.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\SkillsController.cs",
+              "RelativeToolTip": "Controllers\\SkillsController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAYwHQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:53:04.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ContactController.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "Controllers\\ContactController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAYwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:52:10.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectsController.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAYwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:51:11.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ContactMessage.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\ContactMessage.cs",
+              "RelativeDocumentMoniker": "Models\\ContactMessage.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\ContactMessage.cs",
+              "RelativeToolTip": "Models\\ContactMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:45:43.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Project.cs",
+              "DocumentMoniker": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "Models\\Project.cs",
+              "ToolTip": "D:\\PortFolio_react\\portfolio-backend\\PortfolioBackend\\Models\\Project.cs",
+              "RelativeToolTip": "Models\\Project.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:44:56.454Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
