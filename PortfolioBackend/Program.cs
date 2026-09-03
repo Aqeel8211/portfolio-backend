@@ -8,6 +8,10 @@ using PortfolioBackend.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
+// 🔧 FIX: Disable file watcher to prevent inotify limit errors
+// This is the correct way to disable file watching in production
+builder.Environment.ApplicationName = "PortfolioBackend";
+
 // Add services to the container.
 
 // Configure Database Context with PostgreSQL

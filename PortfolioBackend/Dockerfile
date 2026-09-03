@@ -15,7 +15,12 @@ FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS runtime
 WORKDIR /app
 COPY --from=build /app/out .
 
+# 🔧 FIX: Disable file watching in production
+ENV DOTNET_USE_POLLING_FILE_WATCHER=false
+ENV DOTNET_WATCH_SUPPRESS_EMOJIS=true
+ENV ASPNETCORE_ENVIRONMENT=Production
 ENV ASPNETCORE_URLS=http://+:8080
+
 EXPOSE 8080
 
 ENTRYPOINT ["dotnet", "PortfolioBackend.dll"]
