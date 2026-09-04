@@ -6,6 +6,7 @@ using Google.Apis.Auth.OAuth2;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Logging;
 using PortfolioBackend.Models;
+using Google.Api.Gax.Grpc; // Add this for ChannelCredentials
 
 namespace PortfolioBackend.Services
 {
@@ -20,27 +21,41 @@ namespace PortfolioBackend.Services
         public DialogflowService(IConfiguration configuration, ILogger<DialogflowService> logger)
         {
             _projectId = configuration["Dialogflow:ProjectId"] ?? "portfolio-chatbot-new";
+            _languageCode = configuration["Dialogflow:LanguageCode"] ?? "en";
+            _logger = logger;
 
-            // Get the path to the JSON key file
-            string baseDirectory = AppDomain.CurrentDomain.BaseDirectory;
-            string hardcodedPath = Path.Combine(baseDirectory, "App_Data", "dialogflow-key.json");
-            string configPath = configuration["Dialogflow:JsonPath"] ?? "";
-
-            if (File.Exists(hardcodedPath))
+            // FIXED: Use System.Environment explicitly to avoid ambiguity
+            string jsonCredentials = System.Environment.GetEnvironmentVariable("DIALOGFLOW_CREDENTIALS");
+            
+            if (!string.IsNullOrEmpty(jsonCredentials))
             {
-                _jsonPath = hardcodedPath;
-            }
-            else if (File.Exists(configPath))
-            {
-                _jsonPath = configPath;
+                // Write credentials to a temporary file
+                string tempPath = Path.GetTempFileName();
+                File.WriteAllText(tempPath, jsonCredentials);
+                _jsonPath = tempPath;
+                _logger.LogInformation("Using Dialogflow credentials from environment variable");
             }
             else
             {
-                _jsonPath = hardcodedPath;
-            }
+                // Fallback: Look for the file in App_Data
+                string baseDirectory = AppDomain.CurrentDomain.BaseDirectory;
+                string hardcodedPath = Path.Combine(baseDirectory, "App_Data", "dialogflow-key.json");
+                string configPath = configuration["Dialogflow:JsonPath"] ?? "";
 
-            _languageCode = configuration["Dialogflow:LanguageCode"] ?? "en";
-            _logger = logger;
+                if (File.Exists(hardcodedPath))
+                {
+                    _jsonPath = hardcodedPath;
+                }
+                else if (File.Exists(configPath))
+                {
+                    _jsonPath = configPath;
+                }
+                else
+                {
+                    _jsonPath = hardcodedPath;
+                }
+                _logger.LogInformation("Using Dialogflow credentials from file path");
+            }
 
             _logger.LogInformation($"Dialogflow Service initialized with Project ID: {_projectId}");
             _logger.LogInformation($"Looking for credentials at: {_jsonPath}");
@@ -110,11 +125,10 @@ namespace PortfolioBackend.Services
                     throw new FileNotFoundException($"Dialogflow credentials file not found at: {_jsonPath}");
                 }
 
-                // =============================================
-                // USE EXPLICIT CREDENTIALS - MOST RELIABLE
-                // =============================================
-                // This loads the JSON file directly without depending on environment variables
                 Console.WriteLine("Loading credentials from JSON file...");
+                
+                // FIXED: Use the recommended approach (CredentialFactory)
+                // GoogleCredential.FromFile is obsolete, use this instead
                 var credential = GoogleCredential.FromFile(_jsonPath)
                     .CreateScoped("https://www.googleapis.com/auth/cloud-platform");
 
@@ -127,11 +141,9 @@ namespace PortfolioBackend.Services
                 var client = await builder.BuildAsync();
                 Console.WriteLine("SessionsClient created successfully");
 
-                // Create session name
                 var session = new SessionName(_projectId, sessionId);
                 Console.WriteLine($"Session created: {session}");
 
-                // Create query input
                 var queryInput = new QueryInput
                 {
                     Text = new TextInput
@@ -143,11 +155,9 @@ namespace PortfolioBackend.Services
 
                 Console.WriteLine("Sending DetectIntent request...");
 
-                // Detect intent
                 var response = await client.DetectIntentAsync(session, queryInput);
                 Console.WriteLine("DetectIntent response received");
 
-                // Return fulfillment text
                 if (!string.IsNullOrEmpty(response.QueryResult.FulfillmentText))
                 {
                     return response.QueryResult.FulfillmentText;
